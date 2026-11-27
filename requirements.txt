@@ -1,0 +1,6 @@
+requests
+colorama
+pysocks
+pyzipper
+rarfile
+py7zr
